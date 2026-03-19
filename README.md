@@ -10,7 +10,7 @@ Welcome to my GitHub! I am a data science graduate student with a strong academi
 - 🔭 I’m currently pursuing my Master of Data Science at the **University of Sydney**.
 - 💡 My expertise lies in end-to-end data pipelines, from raw data preprocessing to deploying interactive BI dashboards and REST APIs.
 - 🌱 I’m currently focused on exploring advanced Machine Learning, AIGC, and Natural Language Processing (Transformer architectures).
-- 📫 How to reach me: **xima0514@uni.sydney.edu.au**
+- 📫 How to reach me: **xinyim72@gmail.com**
 
 ---
 
